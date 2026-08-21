@@ -1,6 +1,4 @@
-# Harminirezu
-
- Hi there!
+# Hi there!
 
 I'm an **Information Technology** student specializing in **Computer Networks and Infrastructure Security**. I enjoy designing robust network topographies, and experimenting with IoT networks. 
 
